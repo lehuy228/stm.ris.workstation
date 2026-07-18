@@ -61,6 +61,7 @@ namespace STM.MedicalWorkstation.Presentation.Controls
             this.tablePanel3 = new DevExpress.Utils.Layout.TablePanel();
             this.tablePanel5 = new DevExpress.Utils.Layout.TablePanel();
             this.tablePanel2 = new DevExpress.Utils.Layout.TablePanel();
+            this.labelControl4 = new DevExpress.XtraEditors.LabelControl();
             this.tableLayoutPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this._cbDateRange.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this._dateFrom.Properties.CalendarTimeProperties)).BeginInit();
@@ -187,10 +188,10 @@ namespace STM.MedicalWorkstation.Presentation.Controls
             // 
             this._ccbModalities.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.tablePanel2.SetColumn(this._ccbModalities, 0);
+            this.tablePanel2.SetColumn(this._ccbModalities, 1);
             this.tablePanel2.SetColumnSpan(this._ccbModalities, 2);
             this._ccbModalities.EditValue = "";
-            this._ccbModalities.Location = new System.Drawing.Point(4, 38);
+            this._ccbModalities.Location = new System.Drawing.Point(115, 38);
             this._ccbModalities.Margin = new System.Windows.Forms.Padding(4, 2, 4, 0);
             this._ccbModalities.Name = "_ccbModalities";
             this._ccbModalities.Properties.Appearance.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -198,7 +199,7 @@ namespace STM.MedicalWorkstation.Presentation.Controls
             this._ccbModalities.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.tablePanel2.SetRow(this._ccbModalities, 1);
-            this._ccbModalities.Size = new System.Drawing.Size(389, 24);
+            this._ccbModalities.Size = new System.Drawing.Size(278, 24);
             this._ccbModalities.TabIndex = 0;
             // 
             // labelControl6
@@ -261,13 +262,13 @@ namespace STM.MedicalWorkstation.Presentation.Controls
             this.labelControl1.Appearance.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelControl1.Appearance.Options.UseFont = true;
             this.tablePanel2.SetColumn(this.labelControl1, 0);
-            this.labelControl1.Location = new System.Drawing.Point(4, 8);
+            this.labelControl1.Location = new System.Drawing.Point(4, 42);
             this.labelControl1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 0);
             this.labelControl1.Name = "labelControl1";
-            this.tablePanel2.SetRow(this.labelControl1, 0);
-            this.labelControl1.Size = new System.Drawing.Size(87, 16);
+            this.tablePanel2.SetRow(this.labelControl1, 1);
+            this.labelControl1.Size = new System.Drawing.Size(81, 16);
             this.labelControl1.TabIndex = 0;
-            this.labelControl1.Text = "Mã Bệnh Nhân:";
+            this.labelControl1.Text = "Phương Thức:";
             // 
             // _txPatientID
             // 
@@ -669,6 +670,7 @@ namespace STM.MedicalWorkstation.Presentation.Controls
             this.tablePanel2.Columns.AddRange(new DevExpress.Utils.Layout.TablePanelColumn[] {
             new DevExpress.Utils.Layout.TablePanelColumn(DevExpress.Utils.Layout.TablePanelEntityStyle.Absolute, 111F),
             new DevExpress.Utils.Layout.TablePanelColumn(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 100F)});
+            this.tablePanel2.Controls.Add(this.labelControl4);
             this.tablePanel2.Controls.Add(this._ccbModalities);
             this.tablePanel2.Controls.Add(this.labelControl1);
             this.tablePanel2.Controls.Add(this._txPatientID);
@@ -680,6 +682,19 @@ namespace STM.MedicalWorkstation.Presentation.Controls
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Absolute, 26F)});
             this.tablePanel2.Size = new System.Drawing.Size(397, 69);
             this.tablePanel2.TabIndex = 9;
+            // 
+            // labelControl4
+            // 
+            this.labelControl4.Appearance.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelControl4.Appearance.Options.UseFont = true;
+            this.tablePanel2.SetColumn(this.labelControl4, 0);
+            this.labelControl4.Location = new System.Drawing.Point(4, 8);
+            this.labelControl4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 0);
+            this.labelControl4.Name = "labelControl4";
+            this.tablePanel2.SetRow(this.labelControl4, 0);
+            this.labelControl4.Size = new System.Drawing.Size(87, 16);
+            this.labelControl4.TabIndex = 2;
+            this.labelControl4.Text = "Mã Bệnh Nhân:";
             // 
             // OrthancControl
             // 
@@ -770,5 +785,6 @@ namespace STM.MedicalWorkstation.Presentation.Controls
         private DevExpress.Utils.Layout.TablePanel tablePanel4;
         private DevExpress.Utils.Layout.TablePanel tablePanel2;
         private DevExpress.Utils.Layout.TablePanel tablePanel5;
+        private DevExpress.XtraEditors.LabelControl labelControl4;
     }
 }
