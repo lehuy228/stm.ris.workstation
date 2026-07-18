@@ -1,0 +1,17 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace STM.MedicalWorkstation.Application.DTOs.KetLuan
+{
+    public class GoiYKetLuanRequest
+    {
+        public string name { get; set; }
+        public string madichvu { get; set; }
+        public string kqcls_denghi { get; set; }
+        public string kqcls_mota { get; set; }
+        public string kqcls_ketluan { get; set; }
+    }
+}

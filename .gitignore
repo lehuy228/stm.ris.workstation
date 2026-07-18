@@ -1,0 +1,73 @@
+# ==== Visual Studio / .NET ====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# MSTest / test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+# ReSharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+# Rời rạc / tệp tạm
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+*.pdb
+*.cache
+*.log
+
+# ClickOnce / publish
+publish/
+*.publishsettings
+PublishScripts/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Cấu hình / bí mật cục bộ
+*.env
+appsettings.*.local.json
+*.pfx
+*.snk
+
+# Thư mục log riêng của dự án
+logs/
